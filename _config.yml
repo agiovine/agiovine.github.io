@@ -5,4 +5,4 @@ title: A Giovine's Actual Website
 logo: /assets/img/baby07.jpg
 description: This is my current (2025) website.
 github:
-  is_project_page: false
+- is_project_page: false
