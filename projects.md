@@ -4,7 +4,7 @@ Here are some of my present and past projects:
 
 * The History of Anthropology Review (HAR): [histanthro.org](https://histanthro.org/)
 * H-SEAsia: [networks.h-net.org/h-seasia](https://networks.h-net.org/h-seasia)
-* A email newsletter for Belchertown (coming soon!)
+* An email newsletter for Belchertown (coming soon!)
 * "What is General Semantics?"
 * BTown Revolutionary War People Project
 * Web Audio Lab (WAL): [webaudiolab.org](https://webaudiolab.org/)
