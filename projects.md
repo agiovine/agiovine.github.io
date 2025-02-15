@@ -1,6 +1,6 @@
 Here are some of my present and past projects:
 
-## Present Projects
+### Present Projects
 
 * The History of Anthropology Review (HAR): https://histanthro.org/
 * H-SEAsia: https://networks.h-net.org/h-seasia
@@ -9,7 +9,7 @@ Here are some of my present and past projects:
 * BTown Revolutionary War People Project
 * Web Audio Lab (WAL): https://webaudiolab.org/
 
-## Past Projects
+### Past Projects
 
 * SPARQLing for Historical Research demonstration project
 * Early 20th century Burmese self/$-improvement handbooks
