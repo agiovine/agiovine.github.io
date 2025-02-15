@@ -13,7 +13,7 @@ Here are some of my present and past projects:
 
 * SPARQLing for historical research demonstration project
 * Early 20th century Burmese self/$-improvement handbooks
-* TEEAL: [teeal.org](https://www.teeal.org/)
-* STEDT: [stedt.berkeley.edu](https://stedt.berkeley.edu/)
+* The Essential Electronic Agricultural Library (TEEAL): [teeal.org](https://www.teeal.org/)
+* The Sino-Tibetan Etymological Dictionary and Thesaurus (STEDT): [stedt.berkeley.edu](https://stedt.berkeley.edu/)
 
 Many of these are collaborations and I have been lucky to work with smart and quirky people across multiple fields.  I will write more about these projects soon.
