@@ -11,7 +11,7 @@ Here are some of my present and past projects:
 
 ### Past Projects
 
-* SPARQLing for Historical Research demonstration project
+* SPARQLing for historical research demonstration project
 * Early 20th century Burmese self/$-improvement handbooks
 * TEEAL: [teeal.org](https://www.teeal.org/)
 * STEDT: [stedt.berkeley.edu](https://stedt.berkeley.edu/)
