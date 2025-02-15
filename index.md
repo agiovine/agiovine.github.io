@@ -10,6 +10,10 @@ Some other relevant facts:
 * I have never been in the fishery industry, and my partner has never been in tobacco (sorry).
 * I am working on making this an active website, and it might take on a different look if I revert back to a digital garden.  Below is a list of site updates completed and planned to give you a sense of currency and keep me motivated.
 
+
+
+
+
 ### Website updates
 * ~~Create website with basic information about site/self.~~ (2025-02-14)
 * Create "past and present projects" page.
