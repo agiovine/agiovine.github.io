@@ -6,7 +6,7 @@ Here are some of my present and past projects:
 * H-SEAsia: [networks.h-net.org/h-seasia](https://networks.h-net.org/h-seasia)
 * An email newsletter for Belchertown (coming soon!)
 * "What is General Semantics?"
-* BTown Revolutionary War People Project
+* BTown Revolutionary War people project
 * Web Audio Lab (WAL): [webaudiolab.org](https://webaudiolab.org/)
 
 ### Past Projects
