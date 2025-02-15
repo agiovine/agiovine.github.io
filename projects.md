@@ -16,4 +16,4 @@ Here are some of my present and past projects:
 * TEEAL: [teeal.org](https://www.teeal.org/)
 * STEDT: [stedt.berkeley.edu](https://stedt.berkeley.edu/)
 
-Many of these are collaborations and I have been lucky to work with many interesting and quirky people across multiple fields.  I will write more about these projects soon.
+Many of these are collaborations and I have been lucky to work with smart and quirky people across multiple fields.  I will write more about these projects soon.
