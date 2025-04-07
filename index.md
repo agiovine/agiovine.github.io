@@ -12,18 +12,3 @@ Some other relevant facts:
 You can get in touch with me through [email](mailto:allegra.giovine@gmail.com).
 
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-
-#### Website updates
-* ~~Create website with basic information about site/self.~~ (2025-02-14)
-* ~~Create basic projects page.~~ (2025-02-15)
-* Figure out site structure and functions.
-* Expand on projects page.
-* Create background/resume page.
